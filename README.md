@@ -1,4 +1,4 @@
-# Halo, saya Edi 👋
+# Halo, saya Trava 👋
 
 Pembuat **web, aplikasi Android (APK), dan konten video** dari Indonesia.
 Saya suka membangun alat yang sederhana, cepat dipakai di HP, dan benar-benar berfungsi — bukan cuma tampilan.
